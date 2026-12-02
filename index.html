@@ -22,6 +22,18 @@
 .status{color:#9bd7b5}.status:before{background:#9bd7b5;box-shadow:none}
 @media(max-width:760px){.contact-actions{justify-content:flex-start}.cert-grid{padding:8px 0}.profile-photo{width:92px;height:92px;flex-basis:92px}}
 @media(max-width:440px){.profile-intro{gap:13px}.profile-intro h3{font-size:1.07rem}.contact-actions{width:100%}.cert-mark{width:62px;height:62px;flex-basis:62px;min-width:62px}}
+
+/* Compact contact section */
+.contact-inner{display:block}
+.contact h2{margin:10px 0}
+.contact-actions{justify-content:flex-start;max-width:none;margin-top:18px;gap:10px}
+.contact-actions .btn{gap:8px;width:auto;min-height:46px;padding:11px 18px}
+.contact-actions svg{width:17px;height:17px;flex:none}
+.btn.email-button{background:var(--warm);border-color:var(--warm);color:#0b1220}
+.btn.email-button:hover{background:var(--warm-soft);border-color:var(--warm-soft)}
+.btn.linkedin-button{background:transparent;border-color:#5277a5;color:#b7d6ff}
+.btn.linkedin-button:hover{background:#14243b}
+@media(max-width:440px){.contact-actions .btn{flex:1 1 auto}}
 </style>
 </head>
 <body>
@@ -36,6 +48,17 @@
 </div></section>
 <section class="section" id="skills"><div class="wrap"><div class="section-head"><div class="eyebrow">02 / Technical toolkit</div><h2>Skills & technologies</h2></div><div class="skill-grid"><article class="skill"><div class="eyebrow">01</div><h3>IT support</h3><p>Hardware troubleshooting, system imaging, ticket documentation and Windows troubleshooting.</p></article><article class="skill"><div class="eyebrow">02</div><h3>Networking</h3><p>TCP/IP, DNS, DHCP, subnetting, VLANs and network troubleshooting.</p></article><article class="skill"><div class="eyebrow">03</div><h3>Systems administration</h3><p>Windows Server, Active Directory, Group Policy, Linux and virtualization.</p></article><article class="skill"><div class="eyebrow">04</div><h3>Identity & access</h3><p>User accounts, security groups, shared folders, NTFS permissions and account recovery.</p></article><article class="skill"><div class="eyebrow">05</div><h3>Automation</h3><p>PowerShell fundamentals, pipelines, loops and repetitive administrative tasks.</p></article><article class="skill"><div class="eyebrow">06</div><h3>Security fundamentals</h3><p>Least privilege, password policies, network isolation and access control.</p></article></div></div></section>
 <section class="section" id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">03 / Background</div><h2>Experience & education</h2></div><div class="two-col"><div class="entry"><div class="eyebrow">Experience</div><h3>Computer Repair Technician</h3><div class="meta">UDT · 2026</div><p>Performed laptop hardware repairs, component replacement, operating system imaging, quality checks and repair ticket documentation.</p></div><div class="entry"><div class="eyebrow">Education</div><h3>Cybersecurity & Networking Technology</h3><div class="meta">Valencia College · A.S. in progress</div><p>Developing practical skills in networking, systems administration and cybersecurity. Currently preparing for the CCNA certification.</p></div></div></div></section>
-<section class="contact" id="contact"><div class="wrap contact-inner"><div><div class="eyebrow">04 / Connect</div><h2>Open to IT opportunities.</h2><p>Interested in IT support, desktop support and network support roles.</p><a class="contact-email" href="mailto:sadracdor00@gmail.com">sadracdor00@gmail.com</a></div><div class="actions contact-actions"><a class="btn primary" href="mailto:sadracdor00@gmail.com">Email me</a><a class="btn warm" href="https://www.linkedin.com/in/sadrac-dor/">LinkedIn ↗</a><a class="btn" href="https://github.com/Dracocod">GitHub ↗</a><!-- Add a verified resume link when the resume is provided. --></div></div></section>
+<section class="contact" id="contact">
+  <div class="wrap contact-inner">
+    <div class="eyebrow">04 / Connect</div>
+    <h2>Let's connect.</h2>
+    <p>Open to IT support, networking and infrastructure opportunities.</p>
+    <div class="actions contact-actions">
+      <a class="btn email-button" href="mailto:sadracdor00@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
+      <a class="btn linkedin-button" href="https://www.linkedin.com/in/sadrac-dor/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v7m0-10v.01M12 17v-7m0 3a3 3 0 0 1 6 0v4"/></svg>LinkedIn</a>
+    </div>
+    <!-- Add a verified resume link when the resume is provided. -->
+  </div>
+</section>
 </main><footer class="footer"><div class="wrap"><span>© 2026 Sadrac Dor</span><span>Technical portfolio · Built with HTML & CSS</span></div></footer>
 </body></html>
